@@ -1,16 +1,60 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**jana203/jana203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I'm Jana! ♡
 
-Here are some ideas to get you started:
+Software Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning, creating, and turning ideas into meaningful software.
+
+✿ Software Development · UI/UX · Creative Solutions
+
+
+
+</div>
+
+♡ About Me
+
+🎓 Software Engineering student.
+
+💻 Building my programming foundations.
+
+🎨 Interested in UI/UX and user-centered design.
+
+🌿 I enjoy exploring ideas and creating useful applications.
+
+✨ Always learning and growing through practice.
+
+✿ Languages & Technologies
+
+Currently learning and exploring:
+
+
+
+
+
+
+
+
+
+
+🌱 Currently Focusing On
+
+Strengthening my programming skills.
+
+Learning software development practices.
+
+Building personal projects.
+
+✧ A Little Note
+
+I believe every great developer starts somewhere.
+
+This is where I document my journey, projects, and everything I learn along the way.
+
+<div align="center">
+
+Thanks for stopping by! ♡
+
+One step, one project, one line of code at a time.
+
+</div>
